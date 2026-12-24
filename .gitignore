@@ -20,3 +20,6 @@ reviews/round1/
 .vercel
 supabase/.temp/
 supabase/.branches/
+
+# Generated Playwright sessions, screenshots, traces and reports.
+blob-report/
